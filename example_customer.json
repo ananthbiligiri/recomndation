@@ -1,0 +1,38 @@
+{
+  "body": {
+    "gender": "Male",
+    "height_cm": 171,
+    "weight_kg": 88,
+    "body_shape": "Rectangle",
+    "neck_cm": 41,
+    "shoulder_width_cm": 43,
+    "chest_cm": 106,
+    "waist_cm": 97,
+    "hips_cm": 101,
+    "arm_length_cm": 61,
+    "inseam_cm": 79,
+    "shirt_size": "L",
+    "pant_waist_inches": 38,
+    "shoe_size_uk": 9,
+    "fit_preference": "Regular Fit"
+  },
+  "appearance": {
+    "skin_tone": {
+      "name": "Medium",
+      "hex": "#AA8871"
+    },
+    "undertone": "Warm",
+    "contrast_level": "Low",
+    "hair_color": {
+      "name": "Deep Brown",
+      "hex": "#806B59"
+    },
+    "eye_color": {
+      "name": "Black-Brown",
+      "hex": "#251A14"
+    }
+  },
+  "occasion": {
+    "primary_occasion": "Casual"
+  }
+}

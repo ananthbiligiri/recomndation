@@ -1,0 +1,108 @@
+{
+ "measurement_ranges": {
+  "height_cm": [
+   145,
+   194
+  ],
+  "weight_kg": [
+   38,
+   140
+  ],
+  "neck_cm": [
+   27,
+   46
+  ],
+  "shoulder_width_cm": [
+   34,
+   53
+  ],
+  "chest_cm": [
+   76,
+   125
+  ],
+  "waist_cm": [
+   53,
+   126
+  ],
+  "hips_cm": [
+   76,
+   136
+  ],
+  "arm_length_cm": [
+   47,
+   70
+  ],
+  "inseam_cm": [
+   63,
+   91
+  ],
+  "pant_waist_inches": [
+   22,
+   50
+  ],
+  "shoe_size_uk": [
+   4,
+   13
+  ]
+ },
+ "default_colours": {
+  "skin": {
+   "Warm": {
+    "Medium": "#BA8E6D",
+    "Medium-Deep": "#A87852",
+    "Light": "#D3B8A3",
+    "Light-Medium": "#C7A388",
+    "Deep": "#8C6342"
+   },
+   "Olive": {
+    "Medium": "#B99B6D",
+    "Light-Medium": "#C7AE88",
+    "Deep": "#8C6F42",
+    "Light": "#D3C0A2",
+    "Medium-Deep": "#A88652"
+   },
+   "Cool": {
+    "Deep": "#8D4F42",
+    "Medium-Deep": "#A96152",
+    "Medium": "#B9796C",
+    "Light": "#D3ABA2",
+    "Light-Medium": "#C79388"
+   },
+   "Neutral": {
+    "Light": "#D3B2A3",
+    "Medium-Deep": "#A96D51",
+    "Deep": "#8C5B43",
+    "Light-Medium": "#C79C88",
+    "Medium": "#BA856D"
+   },
+   "Neutral-Warm": {
+    "Light": "#D3B5A2",
+    "Medium-Deep": "#A87351",
+    "Deep": "#8B5F42",
+    "Medium": "#B98A6D",
+    "Light-Medium": "#C7A088"
+   },
+   "Neutral-Cool": {
+    "Light": "#D4AEA2",
+    "Medium": "#BA7F6D",
+    "Deep": "#8C5443",
+    "Light-Medium": "#C79788",
+    "Medium-Deep": "#A96652"
+   }
+  },
+  "hair": {
+   "Deep Brown": "#725C4C",
+   "Soft Black": "#392E26",
+   "Salt and Pepper": "#8C8175",
+   "Medium Brown": "#9A8266",
+   "Dark Brown": "#534437",
+   "Black": "#221C17"
+  },
+  "eyes": {
+   "Black-Brown": "#271D16",
+   "Dark Brown": "#412E20",
+   "Medium Brown": "#64462A",
+   "Hazel Brown": "#7F6E32"
+  }
+ }
+}
